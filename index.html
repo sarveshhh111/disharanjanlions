@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>DishaRanjan – Lions International District 3234 D1 | Directory 2026-27</title>
+  <meta name="description" content="DishaRanjan District Directory 2026-27 – Lions International District 3234 D1."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- SPLASH -->
+<div id="splash">
+  <div class="splash-bg"></div>
+  <div class="splash-content">
+    <div class="splash-logo-wrap"><img src="logo.png" alt="Lions International Logo" class="splash-logo"/></div>
+    <h1 class="splash-title">दिशारंजन</h1>
+    <h2 class="splash-subtitle">DishaRanjan</h2>
+    <p class="splash-org">Lions International · District 3234 D1</p>
+    <p class="splash-pro">District PRO: <strong>Ln. Ganesh Bhandari</strong></p>
+    <p class="splash-tagline">Not just a directory, a community where service meets friendship</p>
+    <div class="splash-loader" id="splashLoader">
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <p class="loader-text" id="loaderText">Loading…</p>
+    </div>
+    <div class="splash-continue-btn hidden" id="splashContinueBtn">
+      <span>✨ Click anywhere to Open Directory →</span>
+    </div>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="app" class="hidden">
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-logo" id="navLogo" title="Return to Welcome Screen">
+      <img src="logo.png" alt="Lions Logo" class="nav-logo-img"/>
+      <div class="nav-titles">
+        <span class="nav-title">दिशारंजन</span>
+        <span class="nav-sub">District 3234 D1 · 2026-27</span>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <div class="search-box">
+        <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input id="searchInput" class="search-input" type="text" placeholder="Search directory…" autocomplete="off"/>
+        <button id="searchClear" class="s-clear hidden">✕</button>
+      </div>
+      <div id="searchDrop" class="search-drop hidden"></div>
+    </div>
+
+    <div class="nav-actions">
+      <button class="nav-btn" id="tocBtn" title="Bookmarks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="19" height="19"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="16" y2="12"/><line x1="3" y1="18" x2="11" y2="18"/></svg>
+      </button>
+      <button class="nav-btn" id="qrBtn" title="QR Code">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="19" height="19"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="3" height="3"/><rect x="18" y="14" width="3" height="3"/><rect x="14" y="18" width="3" height="3"/><rect x="18" y="18" width="3" height="3"/></svg>
+      </button>
+      <button class="nav-btn" id="fsBtn" title="Fullscreen">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="19" height="19"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- BOOK STAGE -->
+  <main class="stage" id="stage">
+    <button class="arrow arrow-l" id="prevBtn" title="Previous">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="24" height="24"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+
+    <div class="book-scene" id="bookScene">
+      <div class="book" id="book">
+        <!-- Left page (hidden on mobile) -->
+        <div class="page page-l-wrap" id="pageLeftWrap">
+          <div class="page-inner" id="pageLeftInner"></div>
+          <div class="page-spine-l"></div>
+        </div>
+        <!-- Spine -->
+        <div class="spine" id="spine"></div>
+        <!-- Right page -->
+        <div class="page" id="pageRightWrap">
+          <div class="page-inner" id="pageRightInner"></div>
+          <div class="page-spine-r"></div>
+        </div>
+        <!-- Flip card overlay -->
+        <div class="flip-card hidden" id="flipCard">
+          <div class="flip-front" id="flipFront"></div>
+          <div class="flip-back"  id="flipBack"></div>
+        </div>
+      </div>
+    </div>
+
+    <button class="arrow arrow-r" id="nextBtn" title="Next">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="24" height="24"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="foot">
+    <span class="page-num" id="pageNum">Page 1</span>
+    <input type="range" id="slider" class="slider" min="0" value="0"/>
+    <div class="zoom-row">
+      <button class="zbtn" id="zOut">−</button>
+      <span id="zLabel">100%</span>
+      <button class="zbtn" id="zIn">+</button>
+    </div>
+  </footer>
+</div>
+
+<!-- TOC PANEL -->
+<div class="panel hidden" id="tocPanel">
+  <div class="panel-head">
+    <h3>📑 Bookmarks</h3>
+    <button class="close-btn" id="tocClose">✕</button>
+  </div>
+  <div class="panel-body" id="tocBody"><p class="loading-msg">Loading…</p></div>
+</div>
+
+<!-- QR MODAL -->
+<div class="modal hidden" id="qrModal">
+  <div class="modal-bg" id="qrBg"></div>
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3>📱 Scan QR Code</h3>
+      <button class="close-btn" id="qrClose">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="qr-code-wrapper">
+        <div class="qr-code-relative">
+          <div id="qrCode"></div>
+          <img src="logo.png" alt="Lions Logo" class="qr-center-logo"/>
+        </div>
+        <div class="qr-card-label">
+          <div class="qr-card-text-main">District Directory</div>
+          <div class="qr-card-text-sub">District 3234 D1 · 2026-27</div>
+        </div>
+      </div>
+
+      <p class="qr-url" id="qrUrl"></p>
+      <p class="qr-hint">Scan with any smartphone camera to open</p>
+      <button class="copy-btn" id="copyBtn">📋 Copy Link</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay hidden" id="overlay"></div>
+
+<!-- Libraries (ALL LOCAL) -->
+<script src="lib/pdf.min.js"></script>
+<script src="lib/qrcode.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
