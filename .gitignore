@@ -1,3 +1,22 @@
-*.pdf
+# Ignore duplicate or backup PDFs to keep repository size small
+final_enhanced.pdf
+FINALFINAL_enhanced.pdf
+output_backup.pdf
+
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
+
+# Scratch and test files
+scratch/
+test_*.js
+scan.js
+check.js
+gen_titles.js
+titles_array.txt
+rearrange*.py

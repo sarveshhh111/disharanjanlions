@@ -15,7 +15,7 @@ pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdf.worker.min.js';
 /* ══════════════════════════
    CONFIG
 ══════════════════════════ */
-const PDF_SRC        = 'https://pub-722f27095e15439081fa72b950a3722b.r2.dev/output.pdf';
+const PDF_SRC        = 'output.pdf';
 const FLIP_DUR       = 600; // ms
 /* Club main pages range — strictly pages 206 to 283 */
 const CLUB_PAGE_START = 206;
